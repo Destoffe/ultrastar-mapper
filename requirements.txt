@@ -1,0 +1,24 @@
+# Core ML / audio stack.
+# torch must usually be installed first matching your CUDA / CPU situation.
+# See README.md for platform-specific notes.
+
+faster-whisper>=1.0.3
+librosa>=0.10.2
+soundfile>=0.12.1
+numpy>=1.26
+scipy>=1.11
+
+# Hyphenation dictionaries for syllable splitting (yellow -> ye-llow).
+# Pure-Python, ships dictionaries for ~50 languages.
+pyphen>=0.15
+
+# Vocal / instrumental separation. Optional but strongly recommended.
+demucs>=4.0.1
+
+# Required by demucs and faster-whisper acceleration.
+torch>=2.2
+torchaudio>=2.2
+# torchaudio >= 2.8 delegates audio decoding to torchcodec, which is what
+# demucs uses internally to load mp3/m4a/etc. Needs ffmpeg shared libs on
+# PATH (we install ffmpeg via winget in the README).
+torchcodec>=0.10

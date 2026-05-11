@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Project artifacts
+.*_work/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.txt
+!requirements.txt
+!requirements-web.txt
+!requirements-whisperx.txt
+!**/tests/**/*.txt
+
+# Web app
+data/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.tmp_data/
+
+# Tooling
+.cache/
+.pytest_cache/

@@ -1,0 +1,3 @@
+# Optional alignment backend for --use-whisperx / job form toggle.
+# Install only when you want WhisperX instead of faster-whisper defaults.
+whisperx

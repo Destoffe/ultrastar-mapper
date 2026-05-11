@@ -1,0 +1,10 @@
+# Web app deps. Install on top of requirements.txt:
+#   pip install -r requirements.txt -r requirements-web.txt
+
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-multipart>=0.0.9
+
+# YouTube search + download.
+yt-dlp>=2024.12.13

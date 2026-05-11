@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultrastar-mapper"
+version = "0.1.0"
+description = "Generate UltraStar/Karedi karaoke files (.txt) from an audio file using ASR and pitch detection."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "SongTest" }]
+dependencies = [
+    "faster-whisper>=1.0.3",
+    "librosa>=0.10.2",
+    "soundfile>=0.12.1",
+    "numpy>=1.26",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+separation = ["demucs>=4.0.1", "torch>=2.2", "torchaudio>=2.2"]
+web = ["fastapi>=0.115", "uvicorn[standard]>=0.30", "pydantic>=2.7", "yt-dlp>=2024.12.13"]
+
+[project.scripts]
+ultrastar-mapper = "ultrastar_mapper.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ultrastar_mapper*", "web*"]
